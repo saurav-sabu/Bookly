@@ -10,5 +10,6 @@ dependencies = [
     "fastapi[standard]>=0.136.1",
     "passlib>=1.7.4",
     "pydantic-settings>=2.14.0",
+    "pyjwt>=2.12.1",
     "sqlmodel>=0.0.38",
 ]
